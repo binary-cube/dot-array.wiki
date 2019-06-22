@@ -51,3 +51,12 @@ DotArray is a simple PHP Library that can access an array in a dotted manner.
 .. code-block:: php
 
     DotArray::create(['config' => ['some.dotted.key' => 'value']])->get('config.{some.dotted.key}')
+
+User Guide
+==========
+
+.. toctree::
+    :maxdepth: 2
+
+    overview
+    quickstart
